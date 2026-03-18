@@ -1,0 +1,6 @@
+services:
+  elm-stock-viz:
+    build: .
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
